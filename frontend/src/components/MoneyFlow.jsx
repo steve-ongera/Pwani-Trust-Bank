@@ -1,3 +1,4 @@
+//src/components/MoneyFlow.jsx
 import { useRef, useState } from "react";
 import { bank, newKey, submitMoney, unconfirmed } from "../services/api";
 import { fmtDate, fmtKES, Icon, Spinner } from "./ui";

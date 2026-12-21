@@ -1,3 +1,4 @@
+//src/components/NotificationBell.jsx
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { bank } from "../services/api";
